@@ -82,3 +82,37 @@ hardware #highlight("description" ) language:
 
 
 
+=== two way to describe module
+
+- structural verilog 
+#figure(image("assets/structure ex.png"),caption:"")
+- behavioral verilog 
+=== example
+
+#figure(image("assets/verilog example to begin.png"),caption:"")
+
+
+= verilog II
+
+
+== verilog operator
+#figure(image("assets/operator.png"),caption:"")
+
+
+== noncontinuous assignment
+
+#figure(image("assets/noncontinuous.png"),caption:"")
+
+
+#note[
+  Could i turn the case statement to nested if ?\
+Take the mux as a example.when we use case,it would be synthesised as a n-bit mux.When we use if,it would be synthesised as a series-wound 2-bit mux.
+]
+
+== generate
+
+#figure(image("assets/generate.png"),caption:"")
+
+#figure(image("assets/generate1.png"),caption:"")
+
+#link("generate.md")[hello]
